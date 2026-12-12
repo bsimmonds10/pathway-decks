@@ -1,1 +1,1 @@
-# pathway-decks
+Mobile versions of the Pathway Sports decks.
